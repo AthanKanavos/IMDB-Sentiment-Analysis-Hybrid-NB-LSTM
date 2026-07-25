@@ -155,6 +155,8 @@ Results may vary depending on preprocessing, random initialization, environment,
 
 ## Citation
 
+If you use this implementation in your research, please cite the original paper.
+
 ```bibtex
 @inproceedings{DBLP:conf/nids/Papadimitriou0V24,
   author       = {Orestis Papadimitriou and
