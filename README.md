@@ -156,10 +156,29 @@ Results may vary depending on preprocessing, random initialization, environment,
 ## Citation
 
 ```bibtex
-@inproceedings{papadimitriou2024imdbhybrid,
-  title={Advancing Sentiment Analysis of IMDB Movie Reviews with a Hybrid Multinomial Naive Bayes and LSTM Approach},
-  author={Papadimitriou, Orestis and Kanavos, Athanasios and Vonitsanos, Gerasimos and Maragoudakis, Manolis and Mylonas, Phivos},
-  year={2024}
+@inproceedings{DBLP:conf/nids/Papadimitriou0V24,
+  author       = {Orestis Papadimitriou and
+                  Athanasios Kanavos and
+                  Gerasimos Vonitsanos and
+                  Manolis Maragoudakis and
+                  Phivos Mylonas},
+  editor       = {Phivos Mylonas and
+                  Dimitris Kardaras and
+                  Jaime Caro},
+  title        = {Advancing Sentiment Analysis of {IMDB} Movie Reviews with a Hybrid
+                  Multinomial Naive Bayes and {LSTM} Approach},
+  booktitle    = {Novel and Intelligent Digital Systems: Proceedings of the 4th International
+                  Conference, NiDS 2024, Athens, Greece, 25-27 September 2024},
+  series       = {Lecture Notes in Networks and Systems},
+  volume       = {1170},
+  pages        = {276--285},
+  publisher    = {Springer},
+  year         = {2024},
+  url          = {https://doi.org/10.1007/978-3-031-73344-4\_23},
+  doi          = {10.1007/978-3-031-73344-4\_23},
+  timestamp    = {Tue, 05 Aug 2025 22:41:21 +0200},
+  biburl       = {https://dblp.org/rec/conf/nids/Papadimitriou0V24.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
 
